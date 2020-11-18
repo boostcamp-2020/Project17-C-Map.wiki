@@ -7,20 +7,20 @@
 > S010 김승언 S016 문성주 S017 박성민 S033 오동건 S040 이은정 
 
 
-### 🏆 목표
+## 🏆 목표
 - [팀 도전과제](https://github.com/boostcamp-2020/Project17-C-Map/wiki/%EB%AA%A9%ED%91%9C)
 - [프로젝트 방향](https://github.com/boostcamp-2020/Project17-C-Map/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%B0%A9%ED%96%A5)
 
-### 👨‍👨‍👦👩‍👧 그라운드 룰
+## 👨‍👨‍👦👩‍👧 그라운드 룰
 - [팀 규칙](https://github.com/boostcamp-2020/Project17-C-Map/wiki/201117-scrum)
 - [협업 전략](https://github.com/boostcamp-2020/Project17-C-Map/wiki/201118-scrum)
 - [컨벤션](https://github.com/boostcamp-2020/Project17-C-Map/wiki/201118-scrum)
 
-### 📆 계획
+## 📆 계획
 - [백로그](https://docs.google.com/spreadsheets/d/1Q3trigdG_-0GUlkp1kCXsXhY_tV-yS0AarLpdwCj44U/edit#gid=0)
 - [프로토타입 (Adobe XD)](https://xd.adobe.com/view/9ea67691-4b6a-4549-9a77-bcd95447e5f9-cbf5)
 
-### 🌞 Daily Scrum
+## 🌞 Daily Scrum
 <details>
 <summary> 1주차 Daily Scrum</summary>
 
@@ -29,7 +29,7 @@
 
 </details>
 
-### 📝 회의록
+## 📝 회의록
 <details>
 <summary> 1주차 회의록 </summary>
 
@@ -38,7 +38,7 @@
 
 </details>
 
-### 👨‍💻 개발 로그
+## 👨‍💻 개발 로그
 <details>
 <summary>기술, 학습 공유</summary>
 
@@ -49,7 +49,7 @@
 
 </details>
 
-### 🌝 It's Friday!
+## 🌝 It's Friday!
 <details>
 <summary>피어세션</summary>
 
