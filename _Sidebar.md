@@ -7,6 +7,10 @@
 
 ### [📃 양식](https://github.com/boostcamp-2020/Project17-C-Map/wiki/%EC%96%91%EC%8B%9D)
 
+### 📆 계획
+
+- [BackLog](https://docs.google.com/spreadsheets/d/1Q3trigdG_-0GUlkp1kCXsXhY_tV-yS0AarLpdwCj44U/edit#gid=0)
+
 ### 👨‍💻 Daily Scrum
 <details><summary> 1주차 Daily Scrum</summary>
 
