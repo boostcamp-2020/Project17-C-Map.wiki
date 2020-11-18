@@ -29,7 +29,7 @@
 </details>
 
 ### 개발 일지 
-- [스크럼]()
+- [스크럼](https://github.com/boostcamp-2020/Project17-C-Map/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [회의록](https://github.com/boostcamp-2020/Project17-C-Map/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%B0%A9%ED%96%A5)
 - [기술 공유](https://xd.adobe.com/view/9ea67691-4b6a-4549-9a77-bcd95447e5f9-cbf5)
 - [회](https://xd.adobe.com/view/9ea67691-4b6a-4549-9a77-bcd95447e5f9-cbf5)
