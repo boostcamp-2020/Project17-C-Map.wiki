@@ -1,3 +1,8 @@
+## MapC [맵시: 아름답고 보기 좋은 모양새]
+### 맵시 있는 사람들 ✨
+> S010 김승언 S016 문성주 S017 박성민 S033 오동건 S040 이은정 
+
+
 ### [👨‍👨‍👦👩‍👧 팀 그라운드룰](https://github.com/boostcamp-2020/Project17-C-Map/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 
 ### 🏆 목표
