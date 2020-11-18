@@ -15,4 +15,9 @@
 </details>
 
 ### ⚒ 개발 일지
-- [1주차](https://github.com/boostcamp-2020/Project17-C-Map/wiki/%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80)
+<details><summary> 1주차</summary>
+
+- [201117-1주차 계획](https://github.com/boostcamp-2020/Project17-C-Map/wiki/%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80)
+- [201118-클러스터링 알고리즘 공부, 논의](https://github.com/boostcamp-2020/Project17-C-Map/wiki/Week-Day-2-%EC%9E%91%EC%97%85%EC%9D%BC%EC%A7%80)
+
+</details>
