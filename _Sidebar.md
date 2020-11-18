@@ -5,7 +5,7 @@
 - [프로젝트 방향](https://github.com/boostcamp-2020/Project17-C-Map/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%B0%A9%ED%96%A5)
 
 ### 👨‍👨‍👦👩‍👧 그라운드 룰
-- [팀 규칙](https://github.com/boostcamp-2020/Project17-C-Map/wiki/201117-scrum)
+- [팀 규칙](https://github.com/boostcamp-2020/Project17-C-Map/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
 - [협업 전략](https://github.com/boostcamp-2020/Project17-C-Map/wiki/201118-scrum)
 - [컨벤션](https://github.com/boostcamp-2020/Project17-C-Map/wiki/201118-scrum)
 
