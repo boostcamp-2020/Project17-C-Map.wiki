@@ -9,7 +9,7 @@
 
 ### 📆 계획
 
-- [BackLog](https://docs.google.com/spreadsheets/d/1Q3trigdG_-0GUlkp1kCXsXhY_tV-yS0AarLpdwCj44U/edit#gid=0)
+- [BackLog]()
 
 ### 👨‍💻 Daily Scrum
 <details><summary> 1주차 Daily Scrum</summary>
