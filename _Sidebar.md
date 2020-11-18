@@ -11,6 +11,7 @@
 <details><summary> 1주차 Daily Scrum</summary>
 
 - [201117-scrum](https://github.com/boostcamp-2020/Project17-C-Map/wiki/201117-scrum)
+- [201118-scrum](https://github.com/boostcamp-2020/Project17-C-Map/wiki/201118-scrum)
 
 </details>
 
