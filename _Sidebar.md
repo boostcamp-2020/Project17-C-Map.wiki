@@ -27,3 +27,11 @@
 - [201118-클러스터링 알고리즘 공부, 논의](https://github.com/boostcamp-2020/Project17-C-Map/wiki/Week-Day-2-%EC%9E%91%EC%97%85%EC%9D%BC%EC%A7%80)
 
 </details>
+
+### 개발 일지 
+- [스크럼]()
+- [회의록](https://github.com/boostcamp-2020/Project17-C-Map/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%B0%A9%ED%96%A5)
+- [기술 공유](https://xd.adobe.com/view/9ea67691-4b6a-4549-9a77-bcd95447e5f9-cbf5)
+- [회](https://xd.adobe.com/view/9ea67691-4b6a-4549-9a77-bcd95447e5f9-cbf5)
+- [기술 공유](https://xd.adobe.com/view/9ea67691-4b6a-4549-9a77-bcd95447e5f9-cbf5)
+
