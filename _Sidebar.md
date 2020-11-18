@@ -34,7 +34,9 @@
 ### 👨‍💻 개발 로그
 <details>
 <summary>기술, 학습 공유</summary>
-- [클러스터링]()
+
+- [클러스터링](https://www.notion.so/357252773d214eb6a9fc7c00f09987cb)
+
 </details>
 
 <details>
