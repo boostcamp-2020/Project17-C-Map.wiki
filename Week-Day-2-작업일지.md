@@ -42,7 +42,7 @@
 
 중심 기반 / 밀도 기반 
 
-고 - quadTree - 중심 ( 완전 확대 ) 은정, 성민 
-중 - mean-shift + k-means (중+밀) 승언, 동건, 성주 
-저 - k-means ( 거의 한반도 ) - 중심 
+고 - quadTree - 중심 ( 완전 확대 ) 은정, 성민  
+중 - mean-shift + k-means (중+밀) 승언, 동건, 성주  
+저 - k-means ( 거의 한반도 ) - 중심  
 
