@@ -20,33 +20,51 @@
 ### 👨‍💻 Daily Scrum
 <details>
 <summary> 1주차 Daily Scrum</summary>
-- [월요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/201117-scrum)
-- [화요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/201118-scrum)
+
+ - [월요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/201117-scrum)
+ - [화요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/201118-scrum)
+
 </details>
 
 ### 👨‍💻 회의록
 <details>
-<summary> 1주차 Daily Scrum</summary>
-- [월요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/201117-scrum)
+<summary> 1주차 Daily Scrum </summary>
+
+- [월요일] (https://github.com/boostcamp-2020/Project17-C-Map/wiki/201117-scrum)
 - [화요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/201118-scrum)
+
 </details>
 
-### 👨‍💻 기술, 학습 공유
+### 👨‍💻 개발 로그
 <details>
-<summary> 1주차 Daily Scrum</summary>
+<summary>기술, 학습 공유</summary>
+
 - [월요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/201117-scrum)
 - [화요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/201118-scrum)
+
 </details>
 
-### 👨‍💻 트러블 슈팅
 <details>
-<summary> 1주차 Daily Scrum</summary>
+<summary>트러블 슈팅</summary>
+
 - [월요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/201117-scrum)
 - [화요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/201118-scrum)
+
 </details>
 
-### 👨‍💻 피어세션 & 회고
+### 🌝 It's Friday!
 <details>
+<summary>피어세션</summary>
+- [1주차]()
+- [1주차]()
+- [1주차]()
+- [화요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/201118-scrum)
+
+</details>
+
+<details>
+<summary>회고</summary>
 - [월요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/201117-scrum)
 - [화요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/201118-scrum)
+
 </details>
