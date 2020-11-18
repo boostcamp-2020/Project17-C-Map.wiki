@@ -26,8 +26,8 @@
 <details>
 <summary> 1주차 회의록 </summary>
 
-- [월요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/회의록-1주차-월요일-계획-설계)
-- [화요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/회의록-1주차-화요일-클러스터링)
+- [월요일-계획설계](https://github.com/boostcamp-2020/Project17-C-Map/wiki/회의록-1주차-월요일-(계획-설계))
+- [화요일-클러스터링](https://github.com/boostcamp-2020/Project17-C-Map/wiki/회의록-1주차-화요일-(클러스터링))
 
 </details>
 
