@@ -2,7 +2,7 @@
 
 ### 🏆 목표
 
-- [목표](https://github.com/boostcamp-2020/Project17-C-Map/wiki/%EB%AA%A9%ED%91%9C)
+- [팀 도전과제](https://github.com/boostcamp-2020/Project17-C-Map/wiki/%EB%AA%A9%ED%91%9C)
 - [프로젝트 방향](https://github.com/boostcamp-2020/Project17-C-Map/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%B0%A9%ED%96%A5)
 
 ### [📃 양식](https://github.com/boostcamp-2020/Project17-C-Map/wiki/%EC%96%91%EC%8B%9D)
