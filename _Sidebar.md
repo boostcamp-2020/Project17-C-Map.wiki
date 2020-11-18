@@ -4,6 +4,7 @@
 
 - [팀 도전과제](https://github.com/boostcamp-2020/Project17-C-Map/wiki/%EB%AA%A9%ED%91%9C)
 - [프로젝트 방향](https://github.com/boostcamp-2020/Project17-C-Map/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%B0%A9%ED%96%A5)
+- [프로토타입](https://xd.adobe.com/view/9ea67691-4b6a-4549-9a77-bcd95447e5f9-cbf5)
 
 ### [📃 양식](https://github.com/boostcamp-2020/Project17-C-Map/wiki/%EC%96%91%EC%8B%9D)
 
