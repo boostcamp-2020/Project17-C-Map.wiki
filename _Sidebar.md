@@ -1,8 +1,8 @@
 # 🗺 MapC [맵시]
 
 ### 🏆 목표
-- [팀 도전과제](https://github.com/boostcamp-2020/Project17-C-Map/wiki/%EB%AA%A9%ED%91%9C)
 - [프로젝트 방향](https://github.com/boostcamp-2020/Project17-C-Map/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%B0%A9%ED%96%A5)
+- [팀 도전과제](https://github.com/boostcamp-2020/Project17-C-Map/wiki/%EB%AA%A9%ED%91%9C)
 
 ### 👨‍👨‍👦👩‍👧 그라운드 룰
 - [팀 규칙](https://github.com/boostcamp-2020/Project17-C-Map/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
@@ -17,8 +17,8 @@
 <details>
 <summary> 1주차 Daily Scrum</summary>
 
- - [월요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/201117-scrum)
- - [화요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/201118-scrum)
+ - [화요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/데일리스크럼-1주차-화요일)
+ - [수요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/데일리스크럼-1주차-수요일)
 
 </details>
 
@@ -26,15 +26,15 @@
 <details>
 <summary> 1주차 회의록 </summary>
 
-- [월요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/201117-scrum)
-- [화요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/201118-scrum)
+- [월요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/회의록-1주차-월요일-계획-설계)
+- [화요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/회의록-1주차-화요일-클러스터링)
 
 </details>
 
 ### 👨‍💻 개발 로그
 <details>
 <summary>기술, 학습 공유</summary>
-
+- [클러스터링]()
 </details>
 
 <details>
