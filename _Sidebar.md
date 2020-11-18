@@ -7,7 +7,7 @@
 ### 👨‍👨‍👦👩‍👧 그라운드 룰
 - [팀 규칙](https://github.com/boostcamp-2020/Project17-C-Map/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
 - [협업 전략](https://github.com/boostcamp-2020/Project17-C-Map/wiki/%ED%98%91%EC%97%85-%EC%A0%84%EB%9E%B5)
-- [컨벤션](https://github.com/boostcamp-2020/Project17-C-Map/wiki/201118-scrum)
+- [컨벤션](https://github.com/boostcamp-2020/Project17-C-Map/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ### 📆 계획
 - [백로그](https://docs.google.com/spreadsheets/d/1Q3trigdG_-0GUlkp1kCXsXhY_tV-yS0AarLpdwCj44U/edit#gid=0)
