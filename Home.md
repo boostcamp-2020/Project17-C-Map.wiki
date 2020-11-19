@@ -8,40 +8,42 @@
 ## 🏴‍☠️ 팀 슬로건 
 > 잠무자, 잠죽자 ,, (잠은 무덤에서[죽어서] 자자는 뜻 🙃)
 
-## 🏆 목표
-- [팀 도전과제](https://github.com/boostcamp-2020/Project17-C-Map/wiki/%EB%AA%A9%ED%91%9C)
+### 🏆 목표
 - [프로젝트 방향](https://github.com/boostcamp-2020/Project17-C-Map/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%B0%A9%ED%96%A5)
+- [팀 도전과제](https://github.com/boostcamp-2020/Project17-C-Map/wiki/%EB%AA%A9%ED%91%9C)
 
-## 👨‍👨‍👦👩‍👧 그라운드 룰
-- [팀 규칙](https://github.com/boostcamp-2020/Project17-C-Map/wiki/201117-scrum)
-- [협업 전략](https://github.com/boostcamp-2020/Project17-C-Map/wiki/201118-scrum)
-- [컨벤션](https://github.com/boostcamp-2020/Project17-C-Map/wiki/201118-scrum)
+### 👨‍👨‍👦👩‍👧 그라운드 룰
+- [팀 규칙](https://github.com/boostcamp-2020/Project17-C-Map/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
+- [협업 전략](https://github.com/boostcamp-2020/Project17-C-Map/wiki/%ED%98%91%EC%97%85-%EC%A0%84%EB%9E%B5)
+- [컨벤션](https://github.com/boostcamp-2020/Project17-C-Map/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 
-## 📆 계획
+### 📆 계획
 - [백로그](https://docs.google.com/spreadsheets/d/1Q3trigdG_-0GUlkp1kCXsXhY_tV-yS0AarLpdwCj44U/edit#gid=0)
 - [프로토타입 (Adobe XD)](https://xd.adobe.com/view/9ea67691-4b6a-4549-9a77-bcd95447e5f9-cbf5)
 
-## 🌞 Daily Scrum
+### 🌞 Daily Scrum
 <details>
 <summary> 1주차 Daily Scrum</summary>
 
- - [월요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/201117-scrum)
- - [화요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/201118-scrum)
+ - [화요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/데일리스크럼-1주차-화요일)
+ - [수요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/데일리스크럼-1주차-수요일)
 
 </details>
 
-## 📝 회의록
+### 📝 회의록
 <details>
 <summary> 1주차 회의록 </summary>
 
-- [월요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/201117-scrum)
-- [화요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/201118-scrum)
+- [월요일-계획설계](https://github.com/boostcamp-2020/Project17-C-Map/wiki/회의록-1주차-월요일-(계획-설계))
+- [화요일-클러스터링](https://github.com/boostcamp-2020/Project17-C-Map/wiki/회의록-1주차-화요일-(클러스터링))
 
 </details>
 
-## 👨‍💻 개발 로그
+### 👨‍💻 개발 로그
 <details>
 <summary>기술, 학습 공유</summary>
+
+- [클러스터링](https://www.notion.so/357252773d214eb6a9fc7c00f09987cb)
 
 </details>
 
@@ -50,7 +52,7 @@
 
 </details>
 
-## 🌝 It's Friday!
+### 🌝 It's Friday!
 <details>
 <summary>피어세션</summary>
 
@@ -72,3 +74,4 @@
 - [5주차]()
 
 </details>
+
