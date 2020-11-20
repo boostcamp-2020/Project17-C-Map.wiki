@@ -19,7 +19,7 @@
  - [화요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/데일리스크럼-1주차-화요일)
  - [수요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/데일리스크럼-1주차-수요일)
  - [목요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/데일리스크럼-1주차-목요일)
- - [금요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/데일리스크럽-1주차-금요일)
+ - [금요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/데일리스크럼-1주차-금요일)
 
 </details>
 
