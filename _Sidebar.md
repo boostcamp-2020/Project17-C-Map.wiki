@@ -36,6 +36,7 @@
 <summary>기술, 학습 공유</summary>
 
 - [클러스터링](https://www.notion.so/357252773d214eb6a9fc7c00f09987cb)
+- [코어데이터](https://www.notion.so/Core-Data-a1c0202086a446c491b16c3f53e8b41c)
 
 </details>
 
