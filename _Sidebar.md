@@ -27,6 +27,7 @@
 <summary>2주차 Daily Scrum</summary>
 
  - [월요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/데일리스크럼-2주차-월요일)
+ - [화요일](https://github.com/boostcamp-2020/Project17-C-Map/wiki/데일리스크럼-2주차-화요일)
 
 </details>
 
