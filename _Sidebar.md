@@ -72,7 +72,7 @@
 <details>
 <summary>회고</summary>
 
-- [1주차]()
+- [1주차](https://github.com/boostcamp-2020/Project17-C-Map/wiki/%ED%9A%8C%EA%B3%A0-Week-1)
 - [2주차]()
 - [3주차]()
 - [4주차]()
