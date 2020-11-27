@@ -73,7 +73,7 @@
 <summary>회고</summary>
 
 - [1주차](https://github.com/boostcamp-2020/Project17-C-Map/wiki/회고-Week-1)
-- [2주차]()
+- [2주차](https://github.com/boostcamp-2020/Project17-C-Map/wiki/회고-Week-2)
 - [3주차]()
 - [4주차]()
 - [5주차]()
