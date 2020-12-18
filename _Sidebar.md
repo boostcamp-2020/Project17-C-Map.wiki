@@ -86,22 +86,7 @@
 
 </details>
 
-<details>
-<summary>트러블 슈팅</summary>
-
-</details>
-
 ### 🌝 It's Friday!
-<details>
-<summary>피어세션</summary>
-
-- [1주차]()
-- [2주차]()
-- [3주차]()
-- [4주차]()
-- [5주차]()
-
-</details>
 
 <details>
 <summary>회고</summary>
@@ -109,7 +94,7 @@
 - [1주차](https://github.com/boostcamp-2020/Project17-C-Map/wiki/회고-Week-1)
 - [2주차](https://github.com/boostcamp-2020/Project17-C-Map/wiki/회고-Week-2)
 - [3주차](https://github.com/boostcamp-2020/Project17-C-Map/wiki/회고-Week-3)
-- [4주차]()
-- [5주차]()
+- [4주차](https://github.com/boostcamp-2020/Project17-C-Map/wiki/회고-Week-4)
+- [5주차](https://github.com/boostcamp-2020/Project17-C-Map/wiki/회고-Week-5)
 
 </details>
